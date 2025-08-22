@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<a href="students.sql"></a>
+<!-- ------------------------------------------
+
+#3 td845 : index.html (Search by Name Section)
+Author: Tyler Dougherty
+Drexel ID: td845
+Purpose: INFO152-HW2,
+         Provide form to search student info by full name
+
+------------------------------------------ -->
+
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Student Information Management System</title>    
+        <!-- relative path to the External CSS organized in the subfolder-->
+        <link rel="stylesheet" href="css/styles.css">   
+    </head>
+
+    <body>
+        <main>
+            <h1>Student Information Management System</h1>            
+
+            <p>Welcome to the Student Information Management System!</p>
+            <p>This system allows you to manage student information, including viewing, searching, and enrolling students to the student database.</p>
+
+            <h2>System Functions</h2>
+
+            <!-- Section One: Show All Students' Information -->
+            <section>
+                <h3>Show Information of All Students</h3>
+                <p>Click the button below to view information for all students in the system database.</p>
+
+                <!-- send the request with GET method to the relative path indicated by the`action` attribute in the `form` -->
+                <form action="php/show_all_students.php" method="get">    
+                    <button type="submit">Show All Students</button>
+                </form>
+
+            </section>
+
+            <!-- Section Two: Search Students by GPA -->
+            <section>
+                <h3>Search Students by GPA</h3>
+                <p>Enter a GPA value to search for students with a GPA greater than or equal to that value.</p>
+                <form action="php/search_by_gpa.php" method="get">
+                    <input type="number" step="0.01" name="gpa_value" placeholder="Enter GPA" required>
+                    <button type="submit">Search by GPA</button>
+                </form>
+            </section>
+
+            <!-- Section Three: Search Student by Name -->
+            <!--  
+                Text content that you may use (or create your own better text) for:
+                heading level 3 of this section: Search Student by Name 
+                paragraph intro of this section: Enter a student's full name and click the button to search for the student.
+            -->
+            <!-- #3.1 td845 : Create a new section in index.html to search student by full name -->
+            <section>
+                <h3>Search Student by Name</h3>
+                <p>Enter a student's full name and click the button to search for the student.</p>
+                <form action="php/search_by_name.php" method="get">
+                    <input type="text" name="student_name" placeholder="Enter Full Name" required>
+                    <button type="submit">Search by Name</button>
+                </form>
+            </section>
+     
+            <!-- Section Four: Add New Student -->
+            <!--  
+                Text content that you may use (or create your own better text) for:
+                heading level 3 of this section: Enroll A New Student
+                paragraph intro of this section: Fill in the fields below to enroll a new student to the system database.
+            -->
+            <!-- 4.1 td845: Enroll A New Student -->
+            <section>
+                <h3>Enroll A New Student</h3>
+                <p>Fill in the fields below to enroll a new student to the system database.</p>
+
+                <form action="php/enroll_student.php" method="post">
+                    <input type="text" name="full_name" placeholder="Full Name" required>
+                    <input type="text" name="academic_year" placeholder="Academic Year (e.g., Freshman)" required>
+                    <input type="text" name="major" placeholder="Major (e.g., Computer Science)" required>
+                    <input type="number" step="0.01" name="gpa" placeholder="GPA (e.g., 3.75)" required>
+                    <button type="submit">Enroll Student</button>
+                </form>
+            </section>
+            
+                
+                
+                
+                    
+                    
+                    
+                    
+                    
+                
+            
+
+        </main>
+        
+    </body>
+</html> 

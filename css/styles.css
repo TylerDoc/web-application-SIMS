@@ -1,0 +1,97 @@
+/* ****************************************
+
+#0.1 td845 : styles.css
+Author: Tyler Dougherty
+Drexel ID: td845
+Purpose: INFO152-HW2,
+         Global shared theme styles applied across all pages
+
+**************************************** */
+
+/* area and container element style */
+body {
+    font-family: Arial, sans-serif;
+    padding: 10px; 
+}
+
+main {
+    width: 60%;
+    margin: auto;
+    margin-top: 48px;
+    padding: 48px 100px;
+    box-shadow: 0px 0px 80px rgba(0, 0, 0, 0.48);
+    border-radius: 48px; 
+}
+
+section {
+    width: 80%;
+    margin: auto;
+    margin-bottom: 20px;
+    border-radius: 30px;
+    padding: 8px 48px;
+    background-color: rgb(249, 249, 249);
+}
+
+footer {
+    width: 60%;
+    margin: auto;
+    padding: 30px;  
+}
+ 
+ 
+/* common tag selectors */
+h1 {
+    text-align: center;
+    color: rgb(51, 51, 51);
+}
+
+h2 {
+    color: rgb(85, 85, 85);
+}
+
+h3 {
+    color: rgb(102, 102, 102);
+}
+
+p {
+    color: rgb(153, 153, 153);
+}
+
+form {
+    margin-bottom: 20px;
+}
+
+  
+/* Button tag and Link tag */
+button, 
+.btn {
+    display: inline-block;
+    background: rgb(110, 140, 200);
+    color: #fff;
+    padding: 10px 20px;
+    margin: 5px 0;
+    border-radius: 15px;
+    cursor: pointer;
+    text-decoration: none;
+    /* border: none; */
+}
+
+/* Button tag and Link tag, Pseudo-class selector, hover mouse change style */
+button:hover, 
+.btn:hover {
+    background: rgb(125, 180, 200);
+}
+ 
+ 
+/* sytle on form's input element with different type */
+input[type="text"],
+input[type="number"] {
+    width: 100%;
+    padding: 5px;
+    margin: 5px 0; 
+} 
+
+
+
+
+ 
